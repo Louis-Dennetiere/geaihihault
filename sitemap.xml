@@ -2,49 +2,49 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
     <url>
-        <loc>https://www.geaihihault.dev.fr/</loc>
+        <loc>https://www.geaihihault.dev/</loc>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
 
     <url>
-        <loc>https://www.geaihihault.dev.fr/a-propos.html</loc>
+        <loc>https://www.geaihihault.dev/a-propos.html</loc>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
 
     <url>
-        <loc>https://www.geaihihault.dev.fr/developpeur-freelance-douai.html</loc>
+        <loc>https://www.geaihihault.dev/developpeur-freelance-douai.html</loc>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <url>
-        <loc>https://www.geaihihault.dev.fr/blog.html</loc>
+        <loc>https://www.geaihihault.dev/blog.html</loc>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
 
     <url>
-        <loc>https://www.geaihihault.dev.fr/contact.html</loc>
+        <loc>https://www.geaihihault.dev/contact.html</loc>
         <changefreq>monthly</changefreq>
         <priority>0.5</priority>
     </url>
 
     <url>
-        <loc>https://www.geaihihault.dev.fr/articles/prix-site-internet.html</loc>
+        <loc>https://www.geaihihault.dev/articles/prix-site-internet.html</loc>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 
     <url>
-        <loc>https://www.geaihihault.dev.fr/articles/freelance-ou-agence.html</loc>
+        <loc>https://www.geaihihault.dev/articles/freelance-ou-agence.html</loc>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 
     <url>
-        <loc>https://www.geaihihault.dev.fr/articles/site-responsive.html</loc>
+        <loc>https://www.geaihihault.dev/articles/site-responsive.html</loc>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
